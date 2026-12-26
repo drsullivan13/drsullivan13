@@ -1,41 +1,76 @@
 # Hi, I'm Dan
 
-**Senior Full-Stack Engineer** | **UPenn MSE (AI)** | **Former D1 Athlete**
+I'm a software engineer at Liberty Mutual, where I lead engineering on ways for people and their AI agents to get things done with an insurer. Outside work I build games, iPhone apps and tools for reading financial filings. Former D1 athlete.
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-web-services&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bun](https://img.shields.io/badge/-Bun-000000?style=flat-square&logo=bun&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=anthropic&logoColor=white)
+[My site](https://dansullivan-self.vercel.app) · [LinkedIn](https://www.linkedin.com/in/danielsullivan2025/) · [Email](mailto:drsullivan13@gmail.com)
 
-> Building at the intersection of full-stack engineering and AI. I ship fast, architect for scale, and believe interfaces should be experiences, not obstacles.
+## At work
 
-## Current Projects
+- **Car insurance quotes in ChatGPT.** I was the lead engineer on the launch that made Liberty Mutual the [first major US carrier to offer quotes inside ChatGPT](https://www.insurancebusinessmag.com/us/news/technology/liberty-mutual-becomes-first-major-us-carrier-to-offer-insurance-quotes-inside-chatgpt-577012.aspx).
+- **Poppy, the Personal Agent Protocol.** I'm the lead engineer for Liberty Mutual, a design partner on this [open standard](https://sierra.ai/blog/poppy) for how your own AI agent identifies itself to a company, gets your permission and acts for you.
 
-- **[Portfolio Intelligence Agent](https://github.com/drsullivan13/portfolio-intelligence-agent)** - AI-powered investment intelligence system: SEC filing analysis, RAG with Pinecone, Claude Sonnet 4.5, event-driven serverless on AWS | [Demo](https://www.youtube.com/watch?v=sEtuzD5Z9j0&list=PL--sOUbTSgLcXMvHaxZW1xhI6LzTeE9YU&index=1)
-- **[Portfolio Intelligence UI](https://github.com/drsullivan13/portfolio-intelligence-agent-ui)** - Dashboard for the agent: real-time event feeds, Slack integration, auth with session management
-- **[Alt Data Dashboard](https://github.com/drsullivan13/alt-data-dashboard)** - NLP-powered analytics platform correlating alternative data signals with stock performance (Next.js, Claude, Supabase) | [Live](https://fin-data-dashboard.vercel.app) | [Demo](https://youtu.be/U5ij0jMuTFQ?si=NMhsZuCoDVxjsK2-)
-- **[ReguTrade](https://github.com/drsullivan13/regutrade)** - Institutional-grade DeFi trade execution on Base L2 with compliance reporting, Uniswap V3 direct contract integration | [Demo](https://youtu.be/Nem_Km6Ty4c?si=YJ4Xhy7j13TVeAkL)
-- **[Portfolio Arcade](https://github.com/drsullivan13/dansullivan)** - My portfolio site reimagined as a 60fps space shooter game engine in React + Canvas
-- **[Weather MCP Server](https://github.com/drsullivan13/weather-server)** - Model Context Protocol server with ATXP micropayment integration for monetizing LLM tool calls
+## Recent projects
 
-## Other Work
+### [Hotfix](https://dansullivan-self.vercel.app)
 
-- **[Freedom League](https://github.com/drsullivan13/freedom-league-ui)** + **[Fantasy Sports Hub](https://github.com/drsullivan13/fantasy-sports-hub)** - Custom fantasy football platform with ESPN API integration | [Live](https://freedom-league-ui.vercel.app)
-- **[News Dash](https://github.com/drsullivan13/news-dash)** + **[API](https://github.com/drsullivan13/news-dash-api)** - Company news tracker with multi-source filtering and Excel export | [Live](https://news-dash-tan.vercel.app)
-- **[Ratatouille](https://github.com/drsullivan13/ratatouille-ui)** + **[API](https://github.com/drsullivan13/ratatouille-api)** - AI-powered recipe generator with model selection (Next.js, Claude/GPT)
+[![Four boss fights from Hotfix, side by side](assets/hotfix.gif)](https://dansullivan-self.vercel.app)
 
-## What I'm Doing
+My personal site is a space shooter. It has five sectors, five bosses and a rollback button that rewinds the world 2.5 seconds, while the timeline you erased keeps fighting beside you. It's written from scratch in TypeScript and WebGL2, with sprites sculpted in code and music synthesised as you play. **[Play it](https://dansullivan-self.vercel.app)** · [Code](https://github.com/drsullivan13/dansullivan)
 
-- **Studying AI** at UPenn (CIS 5210 - Artificial Intelligence, Spring 2026)
-- **Building financial tools** - event-driven pipelines, RAG architectures, real-time analytics
-- **Exploring agentic engineering** - MCP servers, AI-native development workflows
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Connect
+[![LGTM puzzle screens on an iPhone](assets/lgtm.jpg)](https://drsullivan13.github.io/lgtm/)
 
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/drsullivan13)
-[![LinkedIn](https://img.shields.io/badge/-Dan_Sullivan-0077B5?style=flat-square&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/drsullivan13](https://www.linkedin.com/in/danielsullivan2025/))
+**LGTM**
+
+A daily coding puzzle for the age of coding agents. Work out why an app is struggling, brief your agent, then decide whether to merge what it wrote. The rules are written in Blood, for web and iPhone.
+
+**[Play today's](https://drsullivan13.github.io/lgtm/)** · [Code](https://github.com/drsullivan13/lgtm)
+
+</td>
+<td width="50%" valign="top">
+
+[![NPORT Terminal showing a fund's holdings](assets/nport-terminal.jpg)](https://nport-terminal.vercel.app)
+
+**NPORT Terminal**
+
+Look up what a fund holds, straight from its SEC filings. The SQL runs in your browser on DuckDB-Wasm, and an MCP server lets ChatGPT or Claude ask the same questions.
+
+**[Try it](https://nport-terminal.vercel.app)** · [Code](https://github.com/drsullivan13/nport-terminal)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+[![Baby Tracker screens with sample data](assets/baby-tracker.jpg)](https://github.com/drsullivan13/baby-tracker-native)
+
+**Baby Tracker**
+
+A native SwiftUI app for two caregivers. Phones sync directly with each other over an encrypted nearby connection, so there's no server, account or analytics.
+
+[Code](https://github.com/drsullivan13/baby-tracker-native)
+
+</td>
+<td width="50%" valign="top">
+
+[![Portfolio Intelligence Agent architecture diagram](assets/portfolio-agent.jpg)](https://www.youtube.com/watch?v=sEtuzD5Z9j0)
+
+**Portfolio Intelligence Agent**
+
+Watches SEC filings and market news, compares each event with similar recent ones, and sends an analysis to Slack. It runs on AWS Lambda, Pinecone and Claude.
+
+**[Watch the demo](https://www.youtube.com/watch?v=sEtuzD5Z9j0)** · [Code](https://github.com/drsullivan13/portfolio-intelligence-agent) · [Dashboard code](https://github.com/drsullivan13/portfolio-intelligence-agent-ui)
+
+</td>
+</tr>
+</table>
+
+## More
+
+- **[National Freedom League](https://freedom-league-ui.vercel.app)**: weekly power rankings and shareable recaps for my fantasy football league, fed by my own [API for ESPN data](https://github.com/drsullivan13/fantasy-sports-hub). [Code](https://github.com/drsullivan13/freedom-league-ui)
+- **[DreamWeaver](https://github.com/drsullivan13/DreamWeaver)**: parents and kids make illustrated bedtime stories together, by voice or text.
+- **[Financial Intelligence](https://github.com/drsullivan13/alt-data-dashboard)**: ask in plain English how hiring or social sentiment lines up with a stock's price. [Demo](https://www.youtube.com/watch?v=U5ij0jMuTFQ)
+- **[ReguTrade](https://github.com/drsullivan13/regutrade)**: trade on Uniswap V3 with the audit trail an institution needs. [Demo](https://www.youtube.com/watch?v=Nem_Km6Ty4c)
