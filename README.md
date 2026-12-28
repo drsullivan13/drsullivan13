@@ -21,7 +21,7 @@ My personal site is a space shooter. It has five sectors, five bosses and a roll
 <tr>
 <td width="50%" valign="top">
 
-[![LGTM puzzle screens on an iPhone](assets/lgtm.jpg)](https://drsullivan13.github.io/lgtm/)
+[![LGTM puzzle screens](assets/lgtm.jpg)](https://drsullivan13.github.io/lgtm/)
 
 **LGTM**
 
