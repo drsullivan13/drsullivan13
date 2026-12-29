@@ -17,6 +17,14 @@ I'm a software engineer at Liberty Mutual, where I lead engineering on ways for 
 
 My personal site is a space shooter. It has five sectors, five bosses and a rollback button that rewinds the world 2.5 seconds, while the timeline you erased keeps fighting beside you. It's written from scratch in TypeScript and WebGL2, with sprites sculpted in code and music synthesised as you play. **[Play it](https://dansullivan-self.vercel.app)** · [Code](https://github.com/drsullivan13/dansullivan)
 
+### [Breakaway](https://github.com/drsullivan13/breakaway)
+
+[![Racing in the pack at the start of the stage in Breakaway](assets/breakaway.jpg)](https://github.com/drsullivan13/breakaway)
+
+A mountain stage of a bike race in the browser: 65 km through the Pyrenees, 176 riders, and a finish on top of the Col du Portet. The bike physics are written in Blood and run as WebAssembly, and the road follows real map data. It's a prototype and still changing quickly. [Code](https://github.com/drsullivan13/breakaway)
+
+<sub>Screenshot scenery: photos by [overflorian on Panoramax](https://api.panoramax.xyz/api/collections/457383d0-86f4-43ce-a602-edc28f4c297a), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).</sub>
+
 <table>
 <tr>
 <td width="50%" valign="top">
